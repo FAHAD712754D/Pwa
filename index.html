@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PWA</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+</head>
+
+<style>
+  span {
+    color: white;
+
+  }
+
+
+
+  .MAIN {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: x-large;
+    padding-top: 400px;
+
+  }
+
+  .heading {
+    text-align: center;
+    font-size: xx-large;
+    padding-top: 80px;
+    padding-left: 20px;
+  }
+
+  .card {
+    text-align: center;
+    font-size: x-large;
+    padding-top: 80px;
+    padding-left: 20px;
+    line-height: 30px;
+  }
+
+  .last {
+    text-align: center;
+    font-size: xx-large;
+    padding-top: 80px;
+    padding-left: 20px;
+  }
+
+  .container {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: xx-large;
+    padding-top: 80px;
+    padding-left: 20px;
+  }
+
+  .ul li {
+    color: white;
+  }
+
+  .containersh {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: xx-large;
+    padding-top: 40px;
+    padding-left: 20px;
+  }
+
+  ul li {
+    list-style: none;
+    text-align: center;
+    /* display: flex; */
+    justify-content: space-between;
+
+
+
+
+  }
+
+  .complete {
+    background-color: rgb(32, 31, 31);
+    color: white;
+    font-size: 20px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+
+  }
+
+ 
+
+  h3 {
+    font-size: 15px;
+  }
+
+
+</style>
+
+
+<body>
+
+  <nav class="navbar sm:navbar-expand bg-inverse ">
+    <div class="container-fluid">
+      <a class="navbar-brand  " href="#"><span>My Site</span></a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title  " id="navbarNavLabel ">ABOUT</h5>
+          
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">
+                <About< /a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+             <li class="nav-item">
+              <a class="nav-link" href="#">Project </a>
+            </li>
+             <li class="nav-item">
+              <a class="nav-link" href="#">Contact </a>
+            </li>
+          </ul>
+        </div>
+      </dialog>
+      <div class="d-grid gap-2 md:d-flex md:justify-content-end">
+        <button class="btn-solid bg-black fg-info md:me-5" type="button">login</button>
+        <button class="btn-solid theme-primary" type="button">sign up</button>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <div class="vh-100 d-flex flex-column ailign-items-center justify-content-center bg-black text-center">
+
+    <h2 class="fg-white fs-5xl animate__animated animate__rubberBand">My Site </h2>
+    <p class="fg-primary">Unlock Your Potential Explore, Learn, and Grow with Us.</p>
+  </div>
+
+
+  <section class="heading">
+    <h1>Projects</h1>
+    <div class="row row-cols-1 md:row-cols-2 g-4">
+      <div class="col">
+        <div class="card">
+          <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240207150433/ach.jpg" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <!-- <h4 class="card-title">Card title</h4> -->
+            <!-- <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="https://miro.medium.com/v2/resize:fit:1400/1*mpcgiB4uuL7apoNsbk5wtw.png" class="card-img-top"
+            alt="...">
+          <div class="card-body">
+            <!-- <h4 class="card-title">Card title</h4> -->
+            <!-- <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img
+            src="https://www.freecodecamp.org/news/content/images/2021/01/5-Projects-To-Include-in-Your-Frontend-Portfolio.png"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <!-- <h4 class="card-title">Card title</h4> -->
+            <!-- <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content.</p> -->
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="https://www.refrens.com/grow/wp-content/uploads/2023/01/Featured-Images-71-1024x576.png"
+            class="card-img-top" alt="...">
+          <div class="card-body">
+            <!-- <h4 class="card-title">Card title</h4> -->
+            <!-- <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h1>Our Services</h1>
+    <div class="row row-cols-1 md:row-cols-3 g-4">
+      <div class="col ">
+        <div class="card h-100  bg-black">
+          <!-- <img src="..." class="card-img-top" alt="..."> -->
+          <div class="card-body bg-black">
+            <h4 class="card-title fg-info">Web Design</h4>
+            <p class="card-text fg-white">Web design refers to the design of websites. It usually refers to the user
+              experience
+              aspects of website development rather than software development.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100  bg-black">
+          <!-- <img src="..." class="card-img-top" alt="..."> -->
+          <div class="card-body bg-black">
+            <h4 class="card-title fg-info">Digital Marketing</h4>
+            <p class="card-text fg-white">Digital marketing refers to the design of websites. It usually refers to the
+              user
+              experience aspects of website development rather than software development.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100  bg-black">
+          <!-- <img src="..." class="card-img-top" alt="..."> -->
+          <div class="card-body bg-black"> ">
+            <h4 class="card-title fg-info">Photography</h4>
+            <p class="card-text fg-white">Photography refers to the design of websites. It usually refers to the user
+              experience
+              aspects of website development rather than software development.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="row row-cols-1 md:row-cols-3 g-4">
+      <div class="col">
+        <div class="card h-100  bg-black">
+          <!-- <img src="..." class="card-img-top" alt="..."> -->
+          <div class="card-body bg-black">
+            <h4 class="card-title fg-info">Web Design</h4>
+            <p class="card-text fg-white">Web design refers to the design of websites. It usually refers to the user
+              experience
+              aspects of website development rather than software development.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100  bg-black">
+          <!-- <img src="..." class="card-img-top" alt="..."> -->
+          <div class="card-body bg-black">
+            <h4 class="card-title fg-info">Digital Marketing</h4>
+            <p class="card-text fg-white">Digital marketing refers to the design of websites. It usually refers to the
+              user
+              experience aspects of website development rather than software development.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100  bg-black">
+          <!-- <img src="..." class="card-img-top" alt="..."> -->
+          <div class="card-body bg-black">
+            <h4 class="card-title fg-info">Photography</h4>
+            <p class="card-text fg-white">Photography refers to the design of websites. It usually refers to the user
+              experience
+              aspects of website development rather than software development.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="last">
+    <h1>Our Teams</h1>
+    <div class="row row-cols-1 md:row-cols-3 g-4">
+      <div class="col">
+        <div class="card ">
+          <img
+            src="https://media.istockphoto.com/id/1371934584/photo/portrait-of-a-confident-mature-businesswoman-working-in-a-modern-office.jpg?s=612x612&w=0&k=20&c=NF_IO6IEXY3HifRIhRqP0KDFJFdlFwaMwo3zfOOvKnQ="
+            class="card-img-top" alt="...">
+          <div class="card-body bg-black">
+            <h4 class="card-title fg-white">Alyssa Healy Senior</h4>
+            <p class="card-text fg-info">Senior Developer</p>
+            <p class="card-text fg-white">This is a longer card with supporting text below as a natural lead-in to
+              additional
+              content. This content is a little bit longer.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/How_to_become_a_marketing_manager.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body bg-black">
+            <h4 class="card-title fg-white">Eion Morgan</h4>
+            <p class="card-text fg-info">Manager</p>
+            <p class="card-text fg-white">This is a longer card with supporting text below as a natural lead-in to
+              additional
+              content. This content is a little bit longer.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/006/694/117/small/freelance-man-working-on-laptop-at-home-at-night-man-freelancing-smiling-relaxing-after-finishing-work-at-home-at-night-freelance-work-and-work-from-home-concept-photo.jpg"
+            class="card-img-top" alt="...">
+          <div class="card-body bg-black">
+            <h4 class="card-title fg-white">Pet Cummins</h4>
+            <p class="card-text fg-info">Designer</p>
+            <p class="card-text fg-white">This is a longer card with supporting text below as a natural lead-in to
+              additional
+              content.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <footer class="containersh mt-5">
+    <div>
+      <h1>Contact Us</h1>
+      <p>+92-3122973953</p>
+      <div class="ul">
+        <i class="fa-brands fa-github"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </div>
+    </div>
+
+  </footer>
+
+  <section class="complete">
+    <div>
+      <h4 class="last">Made by Fahad Sheikh.</h4>
+      <h3>@2026-MySite | All rights reserved.</h3>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
